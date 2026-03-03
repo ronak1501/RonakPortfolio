@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-brand-dark: #030712;
+  --color-brand-blue: #3b82f6;
+  --color-brand-purple: #8b5cf6;
+  --font-sans: 'Inter', sans-serif;
+}
+
+@layer base {
+  body {
+    background-color: var(--color-brand-dark, #030712);
+    color: #f1f5f9;
+    /* slate-100 */
+    font-family: var(--font-sans, 'Inter', sans-serif);
+    letter-spacing: 0.025em;
+    /* tracking-wide */
+    background-image:
+      radial-gradient(circle at 15% 50%, rgba(59, 130, 246, 0.15), transparent 25%),
+      radial-gradient(circle at 85% 30%, rgba(139, 92, 246, 0.15), transparent 25%);
+    background-attachment: fixed;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #030712;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1f2937;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #3b82f6;
+}
+
+.glass-panel {
+  background-color: rgba(255, 255, 255, 0.05);
+  /* bg-white/5 */
+  backdrop-filter: blur(16px);
+  /* backdrop-blur-lg */
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  /* border-white/10 */
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  /* shadow-2xl */
+}
+
+.text-gradient {
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  background-image: linear-gradient(to right, var(--color-brand-blue, #3b82f6), var(--color-brand-purple, #8b5cf6));
+}
